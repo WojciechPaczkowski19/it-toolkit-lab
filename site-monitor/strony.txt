@@ -1,0 +1,5 @@
+https://www.google.com
+https://github.com
+https://httpbin.org/status/404
+https://nieistniejaca-domena-test12345.pl
+http://neverssl.com

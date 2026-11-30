@@ -1,0 +1,6 @@
+data,url,status,czas_ms,uwagi,https
+2026-11-30 12:32:06,https://www.google.com,200,224,OK,TAK
+2026-11-30 12:32:06,https://github.com,200,63,OK,TAK
+2026-11-30 12:32:06,https://httpbin.org/status/404,404,351,Błąd HTTP,TAK
+2026-11-30 12:32:07,https://nieistniejaca-domena-test12345.pl,BŁĄD,0,ConnectionError,TAK
+2026-11-30 12:32:07,http://neverssl.com,BŁĄD,0,ConnectTimeout,NIE
